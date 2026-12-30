@@ -18,7 +18,6 @@
 DSP_final/
 ├── run_app.py                                    # Điểm chạy ứng dụng Desktop GUI
 ├── requirements.txt                              # Danh sách thư viện Python cần thiết
-├── BaoCao_CuoiKi_DSP_ECG_STM32_...pdf / .docx    # Báo cáo cuối kì hoàn chỉnh
 ├── app/
 │   ├── data_loader.py                            # Đọc linh hoạt .csv, .txt, .mat
 │   ├── dsp_pipeline.py                           # Khử nhiễu, Pan-Tompkins, FFT, SQI, phân loại 5 bệnh

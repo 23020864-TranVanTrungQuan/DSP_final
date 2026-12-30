@@ -15,5 +15,7 @@ results/Tổng hợp kết quả ảnh/
 .DS_Store
 Thumbs.db
 
-# Tài liệu nháp trong docs/
+# Tài liệu nháp trong docs/ & file báo cáo
 docs/*.md
+BaoCao_CuoiKi_*.docx
+BaoCao_CuoiKi_*.pdf
