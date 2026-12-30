@@ -15,9 +15,10 @@
 
 ## 2. Cấu trúc thư mục
 ```text
-project_cuoi_ki/
-├── run_app.py                                    # Chạy ứng dụng GUI
-├── BaoCao_CuoiKi_DSP_ECG_STM32_...docx           # Báo cáo Word cuối kì hoàn chỉnh
+DSP_final/
+├── run_app.py                                    # Điểm chạy ứng dụng Desktop GUI
+├── requirements.txt                              # Danh sách thư viện Python cần thiết
+├── BaoCao_CuoiKi_DSP_ECG_STM32_...pdf / .docx    # Báo cáo cuối kì hoàn chỉnh
 ├── app/
 │   ├── data_loader.py                            # Đọc linh hoạt .csv, .txt, .mat
 │   ├── dsp_pipeline.py                           # Khử nhiễu, Pan-Tompkins, FFT, SQI, phân loại 5 bệnh
@@ -30,18 +31,26 @@ project_cuoi_ki/
 │   ├── 03_ngoai_tam_thu_that_PVC/                # 5 bản ghi MIT-BIH thực tế (106, 119, 200, 208, 233)
 │   ├── 04_rung_nhi_AFIB/                         # 5 bản ghi MIT-BIH thực tế (201, 202, 210, 219, 221)
 │   └── 05_ngoai_tam_thu_nhi_PAC/                 # 4 bản ghi MIT-BIH (118, 209, 220, 222) + A00027 (.mat)
-├── stm32_firmware/ & stm32_cubeide/ecg_hil_f401re/ # Firmware C & Project STM32CubeIDE cho NUCLEO-F411RE
+├── stm32_firmware/                               # Mã nguồn C/H & hướng dẫn nạp (SETUP_STM32.md)
+├── stm32_cubeide/ecg_hil_f401re/                 # Project STM32CubeIDE cho NUCLEO-F411RE
 ├── scripts/
-│   ├── organize_and_extract_mitdb.py             # Trích xuất & phân nhóm 24 bản ghi từ mitdb-1.0.0
-│   ├── export_report_docx.py                     # Sinh 8 hình 300 DPI & xuất báo cáo Word (.docx)
+│   ├── organize_and_extract_mitdb.py             # Trích xuất & phân nhóm 24 bản ghi từ MIT-BIH
+│   ├── export_report_docx.py                     # Sinh hình 300 DPI & xuất báo cáo Word (.docx)
 │   └── test_stm32.py                             # Kiểm tra nhanh kết nối phần cứng UART
 ├── tests/
 │   └── test_all.py                               # Bộ kiểm thử hồi quy tự động
 └── results/                                      # Các bảng CSV kết quả & hình vẽ 300 DPI
 ```
 
-## 3. Cách chạy nhanh
-```powershell
-cd "d:\hoc_tap\đang học\lập trình DSP\project_cuoi_ki"
+## 3. Cách cài đặt & chạy nhanh
+```bash
+git clone https://github.com/23020864-TranVanTrungQuan/DSP_final.git
+cd DSP_final
+pip install -r requirements.txt
 python run_app.py
+```
+
+Chạy kiểm thử tự động:
+```bash
+python tests/test_all.py
 ```
