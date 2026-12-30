@@ -1,0 +1,7 @@
+file,so_mau,thoi_luong_s,chan_doan_pc,stm32_exec_ms,r_peak_match_pct,rmse_vs_pc
+01_normal_NSR.csv,4320,12.0,NSR,214.44,100.0,0.06622
+04_pvc_ventricular.csv,4320,12.0,PVC,211.62,92.9,0.09453
+mit_100_N.csv,10800,30.0,NSR,534.47,100.0,0.04633
+mit_106_V.csv,10800,30.0,PVC,495.97,100.0,0.16747
+mit_202_AFIB.csv,10800,30.0,AFIB,494.92,100.0,0.08677
+mit_209_A.csv,10800,30.0,TACHY,526.32,100.0,0.05043

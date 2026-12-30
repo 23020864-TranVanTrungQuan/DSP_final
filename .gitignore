@@ -1,0 +1,16 @@
+# Môi trường ảo & cache Python
+.venv/
+__pycache__/
+*.py[cod]
+
+# Thư mục bị lồng trùng
+/project_cuoi_ki/
+
+# File nén / trùng lặp dung lượng lớn
+*.zip
+results/Tổng hợp kết quả ảnh/
+
+# File tạm Word / OS / IDE
+~$*.docx
+.DS_Store
+Thumbs.db

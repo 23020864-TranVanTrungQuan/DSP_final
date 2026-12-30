@@ -1,0 +1,7 @@
+numpy>=1.26.0
+scipy>=1.11.0
+matplotlib>=3.8.0
+customtkinter>=5.2.2
+pyserial>=3.5
+
+wfdb[cloud]>=4.1  # chỉ cần cho scripts tải/đánh giá MIT-BIH
